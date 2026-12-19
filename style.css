@@ -1,0 +1,149 @@
+/* Thuộc tính bắt buộc cho body: font-family, font-size */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 115%;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f5;
+}
+
+/* Liên kết Chuyển đến Nội dung chính */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip-link:focus {
+    position: static;
+    display: inline-block;
+    background-color: #d8f3dc;
+    color: #081c15;
+    padding: 8px 14px;
+    font-weight: bold;
+}
+
+/* Thuộc tính bắt buộc cho header: background-color */
+header {
+    background-color: #1b4332;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Bước 4: Thay đổi phần tử nav sử dụng inline-block và chiều rộng 80% */
+nav {
+    display: inline-block;
+    width: 80%;
+    background-color: #d8f3dc;
+    padding: 12px 0;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+    width: 80%;
+}
+
+/* Bước 3: Nhận xét (comment) kiểu dáng hiện có cho phần tử li */
+/* 
+li {
+    display: inline-block;
+    width: 30%;
+    text-align: center;
+} 
+*/
+
+nav li {
+    display: inline-block;
+    width: 30%;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #081c15;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Bước 5: Bộ chọn hậu duệ chỉ tạo kiểu cho hình ảnh trong điều hướng rộng 10% */
+nav img {
+    width: 10%;
+    border-radius: 6px;
+    vertical-align: middle;
+}
+
+/* Thuộc tính bắt buộc cho h1: text-align, font-family, color */
+h1 {
+    text-align: center;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: #ffffff;
+    margin-top: 15px;
+}
+
+/* Thuộc tính bắt buộc cho main: background-color, font-size */
+main {
+    background-color: #fffef2;
+    font-size: 100%;
+    padding: 25px 40px;
+    min-height: 350px;
+}
+
+/* Thuộc tính bắt buộc cho p: line-height */
+p {
+    line-height: 1.6;
+    color: #1b1b1b;
+}
+
+/* Thuộc tính bắt buộc cho footer: background-color */
+footer {
+    background-color: #2d6a4f;
+    padding: 15px;
+    text-align: center;
+}
+
+footer p {
+    color: #ffffff;
+    font-size: 90%;
+    margin: 0;
+}
+
+footer a {
+    color: #d8f3dc;
+}
+
+/* Bước 6 & Bước 8: Tạo kiểu cho lớp .grid */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: space-around;
+    align-items: center;
+    row-gap: 25px;
+}
+
+/* Bước 7: Bộ chọn hậu duệ chỉ tạo kiểu cho hình ảnh trong lớp .grid rộng 100% */
+.grid img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+/* Bước 9: Tạo kiểu cho lớp .flex */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    row-gap: 20px;
+}
+
+.flex img {
+    width: 250px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 6px;
+}
